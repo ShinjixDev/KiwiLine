@@ -1,136 +1,151 @@
 # KiwiLine
 
-Browser per Android con schede impilate, nero puro ed estensioni di Firefox. È in italiano, usa il motore di Mozilla e si aggiorna da solo.
+**English** · [Italiano](README.it.md)
 
-**[Scarica l'ultima versione](https://github.com/ShinjixDev/KiwiLine/releases/latest)** · Android 10 o successivo, telefoni arm64
+An Android browser with stacked tabs, pure black and Firefox extensions. It's in English and Italian, runs on Mozilla's engine and updates itself.
 
-| Pagina iniziale | Schede impilate | Siti scuri |
+**[Download the latest version](https://github.com/ShinjixDev/KiwiLine/releases/latest)** · Android 10 or later, arm64 phones
+
+| Home page | Stacked tabs | Dark sites |
 |:---:|:---:|:---:|
-| <img src="immagini/pagina-iniziale.png" width="250" alt="Pagina iniziale con i preferiti"> | <img src="immagini/schede.png" width="250" alt="Schede aperte una sopra l'altra"> | <img src="immagini/sito-scuro.png" width="250" alt="Una pagina di Wikipedia scurita"> |
+| <img src="immagini/en/home.png" width="250" alt="Home page with favourites"> | <img src="immagini/en/tabs.png" width="250" alt="Open tabs stacked on top of each other"> | <img src="immagini/en/dark-site.png" width="250" alt="A Wikipedia page turned dark"> |
 
-| Video sulla TV | Menu | Impostazioni |
+| Video on TV | Menu | Settings |
 |:---:|:---:|:---:|
-| <img src="immagini/tv.png" width="250" alt="Striscia con i comandi durante la trasmissione"> | <img src="immagini/menu.png" width="250" alt="Menu di KiwiLine"> | <img src="immagini/impostazioni.png" width="250" alt="Impostazioni di KiwiLine"> |
+| <img src="immagini/en/tv.png" width="250" alt="Strip with controls while casting"> | <img src="immagini/en/menu.png" width="250" alt="KiwiLine menu"> | <img src="immagini/en/settings.png" width="250" alt="KiwiLine settings"> |
 
-- [Cosa sa fare](#cosa-sa-fare)
-- [Installare](#installare)
-- [Primi passi](#primi-passi)
+- [What it does](#what-it-does)
+- [Install](#install)
+- [Getting started](#getting-started)
 - [Privacy](#privacy)
-- [Aggiornamenti e sicurezza](#aggiornamenti-e-sicurezza)
-- [Limiti noti](#limiti-noti)
-- [Domande frequenti](#domande-frequenti)
-- [Componenti di terze parti](#componenti-di-terze-parti)
+- [Updates and security](#updates-and-security)
+- [Known limits](#known-limits)
+- [FAQ](#faq)
+- [Third-party components](#third-party-components)
 
-## Cosa sa fare
+## What it does
 
-### Schede e pagina iniziale
-- Schede impilate a tutta larghezza, una sopra l'altra: si chiudono scorrendo di lato e si possono riaprire.
-- Schede private, che non finiscono nella cronologia e non vengono salvate.
-- Preferiti nella pagina iniziale, da riordinare tenendo premuto e trascinando. In alternativa si può scegliere un sito come pagina iniziale.
-- Barra in basso, a portata di pollice, con suggerimenti mentre scrivi.
-- Ricarica trascinando la pagina verso il basso.
-- Ricerca con Google, DuckDuckGo, Bing, Brave Search o Startpage.
+### Tabs and home page
+- Full-width tabs stacked on top of each other: swipe sideways to close them, and reopen them if you change your mind.
+- Private tabs, which don't end up in history and aren't saved.
+- Favourites on the home page: press, hold and drag to reorder them. You can also pick a site as your home page.
+- A bar at the bottom, within thumb's reach, with suggestions as you type.
+- Pull the page down to reload.
+- Search with Google, DuckDuckGo, Bing, Brave Search or Startpage.
 
-### Popup, annunci ed estensioni
-- Blocca in silenzio i popup verso altri siti e i rimandi ad altre app, anche quando sfruttano un tocco vero. Se un sito ne ha bisogno, si consentono solo lì.
-- uBlock Origin si installa dal menu e funziona anche nelle schede private.
-- Si possono aggiungere le altre estensioni di Firefox per Android.
-- Scegli tu quali app possono aprire i propri link: all'inizio YouTube, YouTube Music e Google Maps.
+### Protected favourites
+- A separate list that only opens with your fingerprint, your face (if Android considers it secure) or your phone PIN.
+- Sites open in private tabs and don't appear in history, suggestions or saved tabs.
+- They lock themselves when you switch apps, go to the Home screen or turn the screen off. Protected tabs disappear and come back after you unlock.
+- Their content isn't visible in recent apps or in screenshots.
 
-### Lettura
-- Siti scuri: scurisce anche le pagine che hanno solo il tema chiaro, con un interruttore per ogni sito.
-- Traduttore che lavora sul telefono, senza inviare la pagina a nessuno.
-- Dimensione del testo, zoom anche sui siti che lo impediscono, ricerca nella pagina e versione desktop.
+### Popups, ads and extensions
+- Silently blocks popups to other sites and jumps to other apps, even when they hijack a real tap. If a site needs them, you can allow them just there.
+- uBlock Origin installs from the menu and also works in private tabs.
+- You can add other Firefox for Android extensions.
+- You choose which apps can open their own links: YouTube, YouTube Music and Google Maps to start with.
 
-### Video sulla TV
-- Trasmette a Chromecast e alle TV compatibili, dal pulsante presente nel lettore del sito.
-- Una striscia sopra la barra mostra titolo e avanzamento, con pausa e chiusura. Resta anche se cambi pagina.
+### Reading
+- Dark sites: also darkens pages that only have a light theme, with a switch for each site.
+- A translator that works on your phone, without sending the page to anyone.
+- Text size, zoom even on sites that prevent it, find in page and desktop version.
 
-### Il resto
-- Password salvate e compilate dal gestore scelto in Android.
-- Download con conferma, cartella a scelta e avanzamento nelle notifiche.
-- Permessi per ogni sito: posizione, fotocamera, microfono, notifiche e dispositivi della rete locale.
-- Ritorno dall'app CieID nella stessa scheda, per gli accessi con la Carta d'Identità Elettronica.
+### Video on TV
+- Casts to Chromecast and compatible TVs, from the button in the site's own player.
+- A strip above the bar shows the title and progress, with pause and close. It stays even if you change page.
 
-## Installare
+### Everything else
+- Passwords saved and filled in by the manager you chose in Android.
+- Downloads with confirmation, a folder of your choice and progress in notifications.
+- If you swipe KiwiLine away from recent apps, private tabs are closed. A download you already confirmed can finish.
+- Permissions for each site: location, camera, microphone, notifications and local network devices.
+- Returns from the CieID app to the same tab, for sign-ins with the Italian electronic identity card.
 
-1. Dal telefono apri l'[ultima versione](https://github.com/ShinjixDev/KiwiLine/releases/latest) e scarica il file che finisce con `-arm64.apk`.
-2. Apri il file. La prima volta Android chiede di consentire l'installazione di app da quella fonte.
-3. Conferma l'installazione.
+## Install
 
-Quasi tutti i telefoni recenti sono arm64. Se Android dice che l'app non è compatibile, il telefono non lo è.
+1. On your phone, open the [latest version](https://github.com/ShinjixDev/KiwiLine/releases/latest) and download the file ending in `-arm64.apk`.
+2. Open the file. The first time, Android asks you to allow installing apps from that source.
+3. Confirm the installation.
 
-## Primi passi
+Almost all recent phones are arm64. If Android says the app isn't compatible, your phone isn't.
 
-| Per | Fai così |
+## Getting started
+
+| To | Do this |
 |---|---|
-| Bloccare gli annunci | Menu ⋮ > Estensioni > Installa uBlock Origin |
-| Usarlo per tutti i link | Impostazioni > Browser predefinito |
-| Aggiungere un preferito | Menu ⋮ > Aggiungi ai preferiti |
-| Aprire una scheda privata | Menu ⋮ > Nuova scheda privata |
-| Far funzionare un sito che usa popup | Menu ⋮ > Consenti popup su quel sito |
-| Rivedere un sito con i suoi colori | Menu ⋮ > togli la spunta a Sito scuro |
-| Tradurre una pagina | Menu ⋮ > Traduci pagina |
-| Guardare un video sulla TV | Tocca l'icona di trasmissione nel lettore, con telefono e TV sulla stessa rete Wi-Fi |
+| Block ads | ⋮ menu > Extensions > Install uBlock Origin |
+| Use it for all links | Settings > Default browser |
+| Add a favourite | ⋮ menu > Add to favourites |
+| Protect a favourite | ⋮ menu > Add to protected favourites (needs a screen lock) |
+| Open a private tab | ⋮ menu > New private tab |
+| Make a site that uses popups work | ⋮ menu > Allow popups on that site |
+| See a site in its own colours | ⋮ menu > untick Dark site |
+| Translate a page | ⋮ menu > Translate page |
+| Watch a video on TV | Tap the cast icon in the player, with phone and TV on the same Wi-Fi network |
 
 ## Privacy
 
-- Cronologia, preferiti e schede restano sul telefono. KiwiLine non ha account né sincronizzazione e non li include nei backup di Android.
-- La traduzione avviene sul telefono: da internet si scaricano solo le lingue.
-- Il controllo degli aggiornamenti legge un file da GitHub una volta al giorno, senza inviare dati tuoi. Si può spegnere.
-- Nelle impostazioni si possono attivare la protezione antitracciamento rigorosa e la modalità Solo HTTPS.
+- History, favourites and tabs stay on your phone. KiwiLine has no account or sync and doesn't include them in Android backups.
+- The list of protected favourites is encrypted with a key held by Android. If you remove your phone's screen lock, the list can't be recovered.
+- Translation happens on your phone: only the languages are downloaded from the internet.
+- The update check reads a file from GitHub once a day, without sending your data. You can turn it off.
+- In settings you can turn on strict tracking protection and HTTPS only mode.
 
-Come con ogni browser, i siti che visiti, il motore di ricerca e le estensioni che installi seguono le loro regole. La trasmissione alla TV usa i servizi di Google.
+As with any browser, the sites you visit, the search engine and the extensions you install follow their own rules. Casting to TV uses Google's services.
 
-## Aggiornamenti e sicurezza
+## Updates and security
 
-KiwiLine cerca una nuova versione una volta al giorno e chiede sempre conferma prima di installarla. I tuoi dati e le schede normali restano; quelle private si chiudono.
+KiwiLine looks for a new version once a day and always asks before installing it. Your data and normal tabs are kept; private ones are closed.
 
-Ogni giorno un controllo automatico verifica se Mozilla ha pubblicato un motore nuovo. In quel caso KiwiLine viene compilato, provato, firmato e pubblicato qui, così le correzioni di sicurezza arrivano presto.
+Every day an automatic check looks for a new engine from Mozilla. When there is one, KiwiLine is built, tested, signed and published here, so security fixes arrive quickly.
 
-Prima di installare un aggiornamento, l'app controlla che il file scaricato corrisponda a quello pubblicato. Android accetta poi solo un file con la stessa firma. Questa è l'impronta SHA-256 del certificato:
+Before installing an update, the app checks that the downloaded file matches the published one. Android then only accepts a file with the same signature. This is the certificate's SHA-256 fingerprint:
 
 ```
 01d74b14fa119d94da336ab5365dc51ed9aa1eaf89f98d392557d3e4fc440ded
 ```
 
-Per controllarla da un computer con gli strumenti di Android:
+To check it from a computer with the Android tools:
 
 ```
-apksigner verify --print-certs KiwiLine-<versione>-arm64.apk
+apksigner verify --print-certs KiwiLine-<version>-arm64.apk
 ```
 
-## Limiti noti
+## Known limits
 
-- Le notifiche dei siti arrivano solo mentre KiwiLine è in esecuzione.
-- L'icona di trasmissione dipende dal sito: se il lettore la mostra solo a Chrome, qui non compare.
-- Durante la trasmissione i tasti volume del telefono non regolano la TV.
-- I riquadri di altri siti dentro una pagina possono restare chiari anche con Sito scuro attivo.
-- L'interfaccia è solo in italiano.
+- Site notifications only arrive while KiwiLine is running.
+- The cast icon depends on the site: if the player only shows it to Chrome, it won't appear here.
+- While casting, the phone's volume buttons don't control the TV.
+- Frames from other sites inside a page may stay light even with Dark site on.
+- The protected section doesn't lock if you move to the other app in split screen.
+- Files you download from protected sites, and their notifications, stay visible. The network and your provider can see which sites you connect to, as with any browser.
 
-## Domande frequenti
+## FAQ
 
-**Perché non è sul Play Store?**
-Per ora KiwiLine si distribuisce solo da questa pagina.
+**Why isn't it on the Play Store?**
+For now KiwiLine is only distributed from this page.
 
-**Perché in Android compare `dev.pila.browser`?**
-È il nome interno, rimasto da quando l'app si chiamava Pila. Cambiarlo impedirebbe gli aggiornamenti.
+**Why does Android show `dev.pila.browser`?**
+It's the internal name, left over from when the app was called Pila. Changing it would break updates.
 
-**Un sito non funziona, cosa provo?**
-Nell'ordine: consenti i popup per quel sito, togli Sito scuro, disattiva uBlock Origin. Se il problema resta, [segnalalo](https://github.com/ShinjixDev/KiwiLine/issues) indicando il sito, la versione di KiwiLine e quella di Android.
+**A site doesn't work, what should I try?**
+In this order: allow popups for that site, turn off Dark site, disable uBlock Origin. If the problem remains, [report it](https://github.com/ShinjixDev/KiwiLine/issues) with the site, your KiwiLine version and your Android version.
 
-**Dov'è il codice sorgente?**
-Il codice di KiwiLine non è pubblico: qui ci sono solo gli APK.
+**How do I change the language?**
+KiwiLine follows Android's language: Italian if your phone is in Italian, English otherwise. From Android 13 you can also choose it just for KiwiLine, under app languages in Android settings.
 
-## Componenti di terze parti
+**Where is the source code?**
+KiwiLine's code isn't public: only the APKs are here.
 
-- [GeckoView](https://mozilla.github.io/geckoview/) di Mozilla, non modificato, con licenza [MPL 2.0](https://www.mozilla.org/MPL/2.0/). Il codice sorgente è su [github.com/mozilla-firefox/firefox](https://github.com/mozilla-firefox/firefox).
-- [Dark Reader](https://github.com/darkreader/darkreader), non modificato, con licenza MIT, © Dark Reader Ltd.
-- Librerie AndroidX, con licenza [Apache 2.0](https://www.apache.org/licenses/LICENSE-2.0).
-- Google Play services, per la trasmissione alla TV.
+## Third-party components
 
-uBlock Origin non è incluso: viene scaricato dal sito delle estensioni di Mozilla solo se scegli di installarlo.
+- [GeckoView](https://mozilla.github.io/geckoview/) by Mozilla, under the [MPL 2.0](https://www.mozilla.org/MPL/2.0/) licence. Its sources are unmodified; the build removes its detailed log messages, which would write the addresses you open to the Android log. The source code is at [github.com/mozilla-firefox/firefox](https://github.com/mozilla-firefox/firefox).
+- [Dark Reader](https://github.com/darkreader/darkreader), unmodified, under the MIT licence, © Dark Reader Ltd.
+- AndroidX libraries, under the [Apache 2.0](https://www.apache.org/licenses/LICENSE-2.0) licence.
+- Google Play services, for casting to TV.
 
-Nelle schermate: testi di Wikipedia, con licenza [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.it), e locandina di Big Buck Bunny, © Blender Foundation, con licenza [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/deed.it).
+uBlock Origin isn't included: it's downloaded from Mozilla's extensions site only if you choose to install it.
 
-KiwiLine è un progetto indipendente, non collegato a Mozilla, Google, Dark Reader o uBlock Origin. I marchi citati appartengono ai rispettivi proprietari.
+In the screenshots: text from Wikipedia, under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/); kiwifruit photo by Luis Miguel Bugallo Sánchez (Lmbuga), from [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Kiwis_006eue.jpg), under [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/); Big Buck Bunny poster, © Blender Foundation, under [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).
+
+KiwiLine is an independent project, not affiliated with Mozilla, Google, Dark Reader or uBlock Origin. The trademarks mentioned belong to their respective owners.
