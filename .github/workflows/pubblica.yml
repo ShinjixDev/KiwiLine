@@ -1,0 +1,28 @@
+name: Pubblica
+
+# Riceve l'APK già firmato sul ramo "arrivo", lo ricompone e lo pubblica come Release.
+on:
+  push:
+    branches: [arrivo]
+
+permissions:
+  contents: write
+
+jobs:
+  pubblica:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Ricompone, controlla e pubblica
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          campo() { python3 -c 'import json,sys; print(json.load(open("KiwiLine-update.json"))[sys.argv[1]])' "$1"; }
+          file="$(campo file)"; nome="$(campo versionName)"
+          cat parte-* > "$file"
+          echo "$(campo sha256)  $file" | sha256sum -c -
+          gh release delete "v$nome" --yes --cleanup-tag 2>/dev/null || true
+          gh release create "v$nome" "$file" KiwiLine-update.json --target main --latest --title "KiwiLine $nome" \
+            --notes "GeckoView $(campo engine) engine. Android 10 or later, arm64 phones. / Motore GeckoView $(campo engine). Android 10 o successivo, telefoni arm64."
